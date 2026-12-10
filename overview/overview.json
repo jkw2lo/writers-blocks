@@ -2,10 +2,10 @@
   "version": 3,
   "name": "Writers Blocks",
   "tagline": "Shape and direction to long-form writing",
-  "pitch": "A workspace for books: map the structure, give every piece a direction, and rearrange freely as you draft.",
+  "pitch": "A reimagined workspace for books and essays: map the structure, give every piece a direction, and rearrange freely.",
   "accent": "#b5502a",
   "status": "Live",
-  "problem": "One long document hides a book's shape until it's too late.",
+  "problem": "A blank page for long-form writing is daunting, thoughts turned into building blocks isn't.",
   "stats": [
     {
       "value": "5",
